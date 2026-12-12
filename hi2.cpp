@@ -9,7 +9,6 @@ int main(){
     cout<<"Welcome To The Number Guessing Game(1-100)\nYou Have a Maximum of 6 tries.\n";
     cout<<"Enter a Number : \n";
     int x,i,flag=0;
-    cout<<r<<endl;
     cin>>x;
     if(x==r){
       cout<<"You have Guessed the number "<<r<<" correctly.\n:)\nYou Win";
