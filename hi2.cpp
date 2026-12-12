@@ -8,8 +8,7 @@ int main(){
     int r = rand()%100 +1;
     cout<<"Welcome To The Number Guessing Game(1-100)\nYou Have a Maximum of 6 tries.\n";
     cout<<"Enter a Number : \n";
-    int x,i,flag=0;
-    cout<<r<<endl;
+    int x,i;
     cin>>x;
     if(x==r){
         cout<<"You Have Guessed Correctly\n";
