@@ -8,10 +8,11 @@ int main(){
     int r = rand()%100 +1;
     cout<<"Welcome To The Number Guessing Game(1-100)\nYou Have a Maximum of 6 tries.\n";
     cout<<"Enter a Number : \n";
-    int x,i;
+    int x,i,flag=0;
+    cout<<r<<endl;
     cin>>x;
     if(x==r){
-        cout<<"You Have Guessed Correctly\n";
+      cout<<"You have Guessed the number "<<r<<" correctly.\n:)\nYou Win";
     }
     else{
     for(i=0;i<5;i++){
@@ -24,13 +25,14 @@ int main(){
             cin>>x;
         }
         else{
-            cout<<"You have Guessed the number correctly\n:)\n"<<r<<endl;
+            cout<<"You have Guessed the number "<<r<<" correctly.\n:)\nYou Win";
+            flag=1;
             break;
         }
     }
     if (x!=r)
-        cout<<"You weren't able to correctly guess the number\n:(\n"<<r<<endl;
-    else
-    cout<<"You have Guessed the number correctly\n:)\n"<<r<<endl;
+        cout<<"You weren't able to correctly guess the number "<<r<<"\n:(\nYou Lose";
+    else if (x==r && flag==0)
+   cout<<"You have Guessed the number "<<r<<" correctly.\n:)\nYou Win";
     }
 }
